@@ -1,0 +1,5 @@
+,MAE,RMSE,R2
+Persistence (baseline),0.699,0.964,0.949
+Linear Regression,0.661,0.906,0.955
+Random Forest,0.691,0.951,0.951
+XGBoost,0.699,0.957,0.95
